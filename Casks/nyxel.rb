@@ -1,9 +1,9 @@
 cask "nyxel" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:   "32382eb583aba57b4e98be266221ddecb7fa6975fe438c042ba835d663565d0d",
-         intel: "d8ac64a763b291a46407f088108d0882fcf5f4105a20333db57ff1def0cb5cc2"
+  version "0.6.0"
+  sha256 arm:   "e481262ac2c875133f34b6e2bb34a72e6b178e342dda44f8bac1e60e7535c7e8",
+         intel: "110006981ebaa956bc20e05fd114ffea09c2308333b491699372ae72b73e1c99"
 
   url "https://github.com/farivarlab/DICOM_Viewer/releases/download/v#{version}/Nyxel-#{version}-macos-#{arch}.zip"
   name "Nyxel DICOM Viewer"
